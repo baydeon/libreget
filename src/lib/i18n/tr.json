@@ -221,11 +221,11 @@
       },
       "files": {
         "name": "Dosyalar",
-        "desc": "Kopyalar, toplu yeniden adlandırma, anlık arama ve uyku moduna geçmeyi engelleme."
+        "desc": "Kopyalar, toplu yeniden adlandırma, anında arama ve uyku moduna geçmeyi engelleme."
       },
       "downloads": {
         "name": "İndirmeler",
-        "desc": "Hızlandırılmış indirmeler ve HLS/DASH bildirimleri."
+        "desc": "Hızlandırılmış indirmeler ve HLS/DASH (manifest) bildirimleri."
       },
       "phone": {
         "name": "Telefon",
@@ -241,7 +241,7 @@
       },
       "ctf": {
         "name": "CTF ve analiz",
-        "desc": "Karma, dosya imzaları, klasik şifreler ve frekans analizi — hepsi çevrimdışı."
+        "desc": "Karma, dosya imzaları, klasik şifreler ve frekans analizi — hepsi çevrimdışı kullanılabilir."
       },
       "twitch": {
         "name": "Twitch",
@@ -249,45 +249,45 @@
       },
       "music": {
         "name": "Müzik",
-        "desc": "Çalma listeleri, şarkı sözleri ve dinleme geçmişiniz; zaten sahip olduğunuz dosyalardan"
+        "desc": "Çalma listeleri, şarkı sözleri ve dinleme geçmişiniz; mevcutta sahip olduğunuz dosyaları kullanır"
       },
       "reddit": {
         "name": "Reddit",
-        "desc": "Gönderileri, videoları ve tüm konuları hâlâ yerindeyken kaydedin"
+        "desc": "Mevcut olan; kaydedilen gönderileri, videoları ve tüm konuları kaydeder"
       },
       "bilibili": {
         "name": "Bilibili",
-        "desc": "Kayan yorumlar — dışarı çıkarın veya videoya işleyin"
+        "desc": "Kayan yorumlar — verileri çekin ve istediğiniz gibi kullanın"
       },
       "games": {
         "name": "Oyunlar",
-        "desc": "Yakaladığınız görüntüleri eve getirin ve bir oyunu almadan önce kontrol edin"
+        "desc": "Bi oyunu satın almasanız bile ekran yakalamalarını anasayfaya taşıyın ve kontrol edin"
       },
       "linkedin": {
         "name": "LinkedIn",
-        "desc": "Resmî veri dışa aktarımınız, kendi bilgisayarınızda okunur"
+        "desc": "Resmi verileri dışa aktarın ve kendi cihazınızda işlenilebilir hale getirin"
       }
     },
     "catalog": {
       "yt-download": {
         "name": "Video indir",
-        "desc": "Bir bağlantı yapıştırın; kalite, biçim ve altyazıyı seçin."
+        "desc": "Sadece bi bağlantı yapıştırın; kalite, biçim ve altyazıyı seçip gerisini bize bırakın."
       },
       "yt-metadata": {
-        "name": "Üst veri",
-        "desc": "Videonun kendisini indirmeden bilgilerini, açıklamasını ve küçük resmini kaydedin."
+        "name": "Üstveri (metadata)",
+        "desc": "Videoyu henüz indirmeden bilgilerini, açıklamasını ve küçük resmini (thumbnail) kaydedin."
       },
       "yt-thumbnails": {
-        "name": "Küçük resimler",
+        "name": "Küçük resimler (Thumbnail)",
         "desc": "Mevcut tüm kapak görsellerine göz atın ve istediğiniz çözünürlükte kaydedin."
       },
       "yt-subtitles": {
         "name": "Altyazılar",
-        "desc": "Altyazıları indirin veya iki dili tek bir çift dilli dosyada birleştirin."
+        "desc": "Altyazıları indirin veya iki dili tek bi (çift dilli) dosyada birleştirin."
       },
       "yt-comments": {
         "name": "Yorumlar ve bölümler",
-        "desc": "Bir videonun yorumlarını veya bölüm işaretlerini alın, süzün ve JSON ya da CSV olarak dışa aktarın."
+        "desc": "Bir videonun yorumlarını veya bölüm işaretlerini alın, filtreleyin ve JSON ya da CSV olarak dışa aktarın."
       },
       "yt-livechat": {
         "name": "Canlı sohbet",
@@ -295,11 +295,11 @@
       },
       "yt-workshop": {
         "name": "Altyazı atölyesi",
-        "desc": "Altyazı dosyalarını düzenleyin, çevirin ve zamanlamasını kaydırın."
+        "desc": "Altyazı dosyalarını düzenleyin, çevirin ve altyazı kaymalarını düzeltip senkronizasyon yapın."
       },
       "video-clip": {
         "name": "Klip kes",
-        "desc": "Diskten bir video seçin ve bir bölümünü kesin. Sonuç indirme sıranıza düşer."
+        "desc": "Cihazınızdan bi videoyu seçin ve bir bölümünü kesip ayırın. İşlem tamamlandığında dosya indirme kuyruğunuza eklenir."
       },
       "video-convert": {
         "name": "Dönüştür",
@@ -307,27 +307,27 @@
       },
       "video-record": {
         "name": "Ekranı kaydet",
-        "desc": "Ekranınızı sistem sesiyle kaydedin. Tekrar tamponu, az önce olanı klip yapar."
+        "desc": "Ekranınızı sistem sesiyle kaydedin. Deminden şimdiye kadar ekranda ne var ne yoksa size dejavu yaşatmak için kaydeder."
       },
       "video-editor": {
         "name": "Zaman çizelgesi düzenleyici",
-        "desc": "Kesme, geçiş ve başlık içeren çok izli zaman çizelgesi. Ücretsiz bir CapCut alternatifi."
+        "desc": "Kesme, biçme, çoklu müzik ekleme, geçişler ve başlık eklemenizi sağlayan çok yönlü agaya beleş bi CapCut alternatifi."
       },
       "video-captions": {
-        "name": "Otomatik alt yazı",
-        "desc": "Konuşmayı yerel olarak yazıya dökün ve altyazıyı videoya işleyin veya dışa aktarın."
+        "name": "Otomatik altyazı",
+        "desc": "Otomatik olarak oluşturulan altyazıları metne dökün veya altyazıyı videoya işleyin yada dışarıya aktarın."
       },
       "video-tts": {
         "name": "Metinden sese",
-        "desc": "Bir metni yerel seslerle anlatıma dönüştürün."
+        "desc": "Bi metni yerel seslendirmeyle, sesli anlatıma dönüştürün."
       },
       "ig-unfollowers": {
         "name": "Seni takip etmeyenler",
-        "desc": "Takipçileri ve takip edilenleri karşılaştırın, hesapları beyaz listeyle koruyun ve güvenli bir hızda takibi bırakın."
+        "desc": "Takipçileri ve takip edilenleri karşılaştırın, dilediğiniz hesapları beyaz listeye ekleyerek koruyun ve güvenli bi hızda takibi bırakın."
       },
       "ig-download": {
         "name": "Gönderi indir",
-        "desc": "Bir bağlantıdan fotoğraf, video, reel, IGTV veya albüm; en iyi kalitede."
+        "desc": "Bi bağlantıyla en iyi kalitede fotoğraf, video, reel, IGTV veya albümü kaydedin."
       },
       "spotify-spicetify": {
         "name": "Temalar ve renkler",
@@ -351,11 +351,11 @@
       },
       "pdf-convert": {
         "name": "Dönüştür",
-        "desc": "PDF'den görsele veya Word'e, ve tersi."
+        "desc": "PDF'den görsele veya Word'e dönüştürün, yada tam tersi."
       },
       "pdf-ocr": {
         "name": "OCR",
-        "desc": "Taranmış PDF'lerdeki metni tanıyarak aranabilir hâle getirin."
+        "desc": "Taranmış PDF'lerdeki metni analiz edip kullanlabilir hâle getirin."
       },
       "sys-clean": {
         "name": "Önbellekleri temizle",
@@ -367,7 +367,7 @@
       },
       "sys-startup": {
         "name": "Başlangıç yöneticisi",
-        "desc": "Sistemle birlikte nelerin başlayacağını seçin."
+        "desc": "Sistemle birlikte (ilk açtığınızda) nelerin başlatılacağını seçin."
       },
       "sys-uninstall": {
         "name": "Kaldırıcı",
@@ -399,15 +399,15 @@
       },
       "ai-prices": {
         "name": "Fiyatları karşılaştır",
-        "desc": "Aynı modelin maliyetini sağlayıcılar arasında karşılaştırın."
+        "desc": "Aynı modelin farklı satıcılardaki fiyatlarını karşılaştırın."
       },
       "speech-transcribe": {
         "name": "Yazıya dök",
-        "desc": "whisper.cpp ile çevrimdışı ses veya videodan altyazı. Modeller istek üzerine indirilir."
+        "desc": "whisper.cpp ile çevrimdışı ses veya videodan altyazı oluşturun. Modeller tercihinize göre indirilir."
       },
       "speech-tts": {
         "name": "Metinden sese",
-        "desc": "Microsoft Edge'in doğal sesleri, ücretsiz, eşzamanlı altyazı dosyasıyla."
+        "desc": "Microsoft Edge'in doğal sesleri, ücretsiz, senkronize altyazı dosyasıyla."
       },
       "speech-translate": {
         "name": "Altyazıları çevir",
@@ -415,15 +415,15 @@
       },
       "speech-dub": {
         "name": "Altyazıdan dublaj",
-        "desc": "Bir SRT'yi her satıra uyan bir ses kanalına dönüştürün ve isterseniz videonun sesini değiştirin."
+        "desc": "Bir SRT'yi her satıra uyan bir seslendirmeye kavuşturun ve isterseniz seslendirmeyi dilediğiniz gibi değiştirin."
       },
       "ai-ollama": {
-        "name": "Yerel modeller (Ollama)",
+        "name": "Yerel AI modelleri (Ollama)",
         "desc": "Yerel modelleri görün, indirin ve kaldırın; ücretsiz sağlayıcı olarak kullanın."
       },
       "ai-usage": {
         "name": "Yapay zekâ harcaması",
-        "desc": "LibreGet'in yapay zekâya ne kadar harcadığı; güne, modele ve göreve göre."
+        "desc": "LibreGet'in yapay zekâyı ne kadar harcadığı; gün, model ve göreve göre."
       },
       "ai-mcp": {
         "name": "MCP sunucusu",
@@ -431,31 +431,31 @@
       },
       "yt-sponsorblock": {
         "name": "SponsorBlock",
-        "desc": "Sponsor, giriş ve çıkış bölümlerini görün ve bunlar olmadan indirmek için yt-dlp bayraklarını alın."
+        "desc": "Sponsor, giriş (intro) ve çıkış (outro) bölümlerini görün ve bunlar olmadan indirmek için yt-dlp bayraklarını alın."
       },
       "yt-dislikes": {
         "name": "Beğenmeme sayıları",
-        "desc": "Return YouTube Dislike'tan beğeni, beğenmeme ve puan."
+        "desc": "Return YouTube Dislike'tan beğeni, beğenmeme ve puan verileri."
       },
       "yt-frames": {
         "name": "Gerçek küçük resim",
-        "desc": "Tıklama tuzağı kapak yerine CDN'de hâlihazırda bulunan kareler (%25/50/75)."
+        "desc": "Tıklama tuzağı (clickbait) olan kapaklar (thumbnail) yerine CDN'den video içerisinde varolan karelerden seçin (%25/50/75)."
       },
       "yt-codec": {
         "name": "H.264'ü zorla",
-        "desc": "Zayıf makinelerde VP9/AV1'den kaçınmak için tarayıcı uzantısı anahtarı."
+        "desc": "Yıllarca kahrınızı çeken emektar cihaznızı VP9/AV1 kodekleriyle daha da yormamak için tarayıcı uzantısı anahtarı."
       },
       "pdf-sanitize": {
         "name": "Güvenli PDF",
-        "desc": "Betikleri ve formları temizlemek için bir PDF'yi piksellerden yeniden oluşturun."
+        "desc": "Farkedemeyeceğiniz kadar KÜÇÜK sinsi kod satırlarını barındıran PDF'leri sayfa sayfa yakıp zararlı kısımlarına bi Holosko diyerek küllerinden yeniden doğmasını sağlayın."
       },
       "doc-slideshare": {
         "name": "SlideShare'den PDF'ye",
-        "desc": "Her slayt en büyük boyutta, tek bir PDF'de birleştirilir."
+        "desc": "Her slaytı en büyük boyutta, tek bir PDF'de birleştirilir."
       },
       "doc-google": {
-        "name": "Google Docs dışa aktarımı",
-        "desc": "Herkese açık Docs, Slides ve Sheets dosyalarını PDF, DOCX, PPTX veya XLSX olarak alın."
+        "name": "Google Dökümanlarını dışa aktarın",
+        "desc": "Herkese açık Dökümanları, Slaytları ve Tabloları PDF, DOCX, PPTX veya XLSX olarak alın."
       },
       "doc-calameo": {
         "name": "Calameo sayfaları",
@@ -470,12 +470,12 @@
         "desc": "Okunabilir kitapları kendi oturumunuzla PDF olarak kaydedin."
       },
       "img-upscale": {
-        "name": "Büyüt",
-        "desc": "Vulkan destekli her GPU'da Real-ESRGAN: yapay zekâyla 2×, 3× veya 4×."
+        "name": "Büyüt (Upscale)",
+        "desc": "Vulkan destekli her GPU'da Real-ESRGAN ile yapay zekaya görsellerinizi 2×, 3× veya 4× kalitesine çıkarın."
       },
       "img-resize": {
         "name": "Görselleri yeniden boyutlandır",
-        "desc": "Genişliğe, yüksekliğe, sığdırmaya veya yüzdeye göre toplu yeniden boyutlandırın; isterseniz biçimi de dönüştürün."
+        "desc": "Görselleri sağa, sola, aşağıya, yukarıya istediğiniz şekilde AI ile genişletin, isterseniz biçimini de değiştirebilirsiniz."
       },
       "img-ocr": {
         "name": "OCR",
@@ -483,7 +483,7 @@
       },
       "files-dupes": {
         "name": "Kopyalar",
-        "desc": "Aynı dosyaları karmaya göre bulun ve güvenle yer açın."
+        "desc": "Yinelenen (çift) dosyaları Hash ile bulun ve güvenle boş alan açın."
       },
       "files-rename": {
         "name": "Toplu yeniden adlandır",
