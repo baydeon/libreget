@@ -1,30 +1,30 @@
 {
   "error": {
     "cause": {
-      "po_token_required": "YouTube, bu videoyu sunmadan önce bir köken kanıtı (PO) belirteci istedi.",
-      "sabr_only": "YouTube yalnızca bu oynatıcının henüz kaydedemediği akışları sundu.",
-      "rate_limited": "Site, bağlantınızdan yapılan indirmelere hız sınırı uyguluyor.",
-      "disk_full": "İndirme diskinde boş alan kalmadı.",
-      "needs_login": "Site, bu içeriğe erişmek için giriş yapılmasını istedi.",
-      "tls_fingerprint": "Site, herhangi bir içerik göndermeden önce bağlantıyı engelledi.",
-      "extractor_outdated": "yt-dlp'nin bu siteye ayak uydurabilmesi için güncellenmesi gerekiyor."
+      "po_token_required": "YouTube, bu videoyu oynatmak için kaynağı doğrulamanı (PO Token) istiyor.",
+      "sabr_only": "YouTube, bu oynatıcının henüz kaydedemediği akışlar sunuyor.",
+      "rate_limited": "Site, bağlantınızdan yapılan indirmelerin hızını sınırılıyor.",
+      "disk_full": "İndirme diskinizde boş alan yok.",
+      "needs_login": "Site, bu içeriğe erişmek için giriş yapılmasını istiyor.",
+      "tls_fingerprint": "Site, herhangi bir içeriği göndermeden önce bağlantınızı engelledi.",
+      "extractor_outdated": "yt-dlp'nin bu siteye ayak uydurması için güncellenmesi gerekiyor."
     },
     "remedy": {
       "import_cookies": "Çerezleri içe aktar",
       "retry": "Tekrar dene",
       "update_ytdlp": "yt-dlp'yi güncelle",
       "updated": "yt-dlp güncellendi",
-      "pot_guide": "PO belirteci rehberini aç"
+      "pot_guide": "PO Token rehberini aç"
     }
   },
   "confirm_close": {
     "title": "Devam eden indirmeler",
-    "message": "{{count}} etkin indirmeniz var. Şimdi kapatırsanız iptal edilecekler.",
+    "message": "{{count}} etkin indirmeniz var. Kapatırsanız iptal edilecek.",
     "cancel": "Çalışmaya devam etsin",
     "confirm": "Yine de kapat"
   },
   "legal": {
-    "title": "LibreGet'i sorumlu şekilde kullanın",
+    "title": "LibreGet'i sorumluluk bilincinde kullanın",
     "body_paragraph_1": "LibreGet, erişim hakkınız olan medyaları indirmeniz için bir araçtır. İndirme yaptığınız her platformun telif haklarına ve hizmet şartlarına uymaktan siz sorumlusunuz.",
     "body_paragraph_2": "Devam ederek şunları kabul etmiş olursunuz:",
     "rule_copyright": "Yalnızca sahibi olduğum, lisansım bulunan veya yeniden kullanıma açıkça izin verilen içerikleri indireceğim.",
@@ -38,7 +38,7 @@
     "more": "ve {{count}} tane daha...",
     "restore": "İndirmelere devam et",
     "discard": "Vazgeç",
-    "restored": "{{count}} indirmeye devam edildi"
+    "restored": "{{count}} indirmeye devam ediliyor"
   },
   "shortcuts": {
     "title": "Klavye kısayolları",
@@ -50,7 +50,7 @@
     "open_settings": "Ayarları aç",
     "search_settings": "Ayarlarda ara",
     "start_download": "İndirmeyi başlat",
-    "cancel_dialog": "Pencereyi kapat veya iptal et",
+    "cancel_dialog": "Pencereyi kapat yada iptal et",
     "nav_home": "Ana Sayfaya git",
     "nav_downloads": "İndirmelere git"
   },
@@ -60,7 +60,7 @@
     "marketplace": "Mağaza",
     "settings": "Ayarlar",
     "about": "Hakkında",
-    "section_primary": "Ana",
+    "section_primary": "Ana Menü",
     "section_app": "Uygulama",
     "section_plugins": "Eklentiler",
     "expand_plugins": "Eklentileri genişlet",
@@ -81,70 +81,70 @@
     "action_paste": "Panodaki URL'yi yapıştır"
   },
   "home": {
-    "more": "Diğer indirme eylemleri",
+    "more": "Daha fazla indirme eylemleri",
     "inspector_title": "İndirme seçenekleri",
-    "hero_title": "Bir bağlantı al, dosyayı indir.",
+    "hero_title": "Bir bağlantı al ve dosyayı indir.",
     "paste": "Yapıştır",
     "paste_empty": "Panonuzda bağlantı yok.",
     "submit": "Bu bağlantıyı indir",
     "saved_count_one": "{{count}} dosya",
     "saved_count_other": "{{count}} dosya",
     "saved_line": "{{files}} · {{size}} kaydedildi",
-    "action_batch": "Birden çok bağlantı",
-    "action_torrent": ".torrent dosyası aç",
+    "action_batch": "Birden çok bağlantı var",
+    "action_torrent": "Bi .torrent dosyası aç",
     "action_p2p": "Birine dosya gönder",
     "action_advanced": "Gelişmiş seçenekler",
     "action_simple": "Basit görünüme dön",
     "value_line": "LibreGet ile {{count}} dosya · {{size}} kaydedildi",
-    "value_first": "İlk indirmeniz yaklaşık bir dakika sürer. Özel içerikler için yalnızca tarayıcı çerezlerinize ihtiyaç var."
+    "value_first": "İlk indirmeniz yaklaşık bir dakika kadar sürebilir. Özel içeriklerin ise sadece tarayıcınızın çerezlerinize ihtiyacı var."
   },
   "tools": {
     "tab": "Araçlar",
     "working": "Çalışıyor…",
-    "url_placeholder": "Bir video URL'si yapıştırın",
-    "metadata_title": "Üst veri alıcı",
-    "metadata_desc": "Videonun kendisini indirmeden bilgilerini, açıklamasını ve küçük resmini kaydedin.",
-    "metadata_action": "Üst verileri al",
+    "url_placeholder": "Bi video URL'si yapıştırın",
+    "metadata_title": "Üstveri (metadata) alıcı",
+    "metadata_desc": "Videonun bilgilerini, açıklamasını ve küçük resmini videoyu indirmeden önce kaydedin.",
+    "metadata_action": "Üstverileri al",
     "metadata_done": "\"{{title}}\" için {{count}} dosya kaydedildi",
-    "thumbnails_title": "Küçük resim indirici",
+    "thumbnails_title": "Küçük görseller (thumbnail) indirici",
     "thumbnails_desc": "Mevcut tüm kapak görsellerine göz atın ve istediğiniz çözünürlükte kaydedin.",
     "thumbnails_action": "Boyutları listele",
     "thumbnails_none": "Bu URL için küçük resim bulunamadı.",
     "thumbnails_saved": "{{name}} kaydedildi",
-    "thumbnails_save": "Bu boyutu kaydet",
+    "thumbnails_save": "Bu boyutta kaydet",
     "thumbnails_default": "Varsayılan",
-    "subs_title": "Altyazı çıkarıcı",
-    "subs_desc": "Altyazıları indirin veya iki dili tek bir çift dilli dosyada birleştirin.",
+    "subs_title": "Altyazı ayıklayıcı",
+    "subs_desc": "Altyazıları indirin veya iki dili tek bi dil dosyasında birleştirin.",
     "subs_action": "Altyazıları listele",
-    "subs_none": "— yok —",
+    "subs_none": "— yok ki —",
     "subs_primary": "Birincil",
     "subs_format": "Biçim",
     "subs_secondary": "İkinci dil",
     "subs_save": "Altyazıyı kaydet",
-    "subs_merge": "Çift dilli birleştir",
-    "subs_merge_hint": "İkinci bir dil seçin; birleştirme için SRT veya VTT gerekir.",
+    "subs_merge": "Çift dili birleştir",
+    "subs_merge_hint": "İkinci bir dil seçin; birleştirme için SRT veya VTT gerekiyor.",
     "subs_saved": "{{name}} kaydedildi",
     "cc_title": "Yorumlar ve bölümler",
-    "cc_desc": "Bir videonun yorumlarını veya bölüm işaretlerini alın, süzün ve JSON ya da CSV olarak dışa aktarın.",
+    "cc_desc": "Bir videonun yorumlarını veya bölüm işaretlerini al, filtrele ve JSON ya da CSV olarak dışa aktar.",
     "cc_comments": "Yorumları al",
     "cc_chapters": "Bölümleri al",
-    "cc_max": "En fazla yorum",
+    "cc_max": "Yorum - En fazla;",
     "cc_sort": "Sırala",
     "cc_sort_top": "En iyi",
     "cc_sort_new": "En yeni",
-    "cc_filter": "Süz…",
-    "cc_none": "Bu URL için hiçbir şey bulunamadı.",
+    "cc_filter": "Filtrele…",
+    "cc_none": "Bu URL'de hiçbir şey bulunamadı.",
     "cc_exported": "{{name}} dışa aktarıldı",
     "cc_showing": "{{total}} içinden {{shown}} gösteriliyor",
     "lc_title": "Canlı sohbet arşivleyici",
-    "lc_desc": "Bitmiş bir canlı yayının sohbet tekrarını alın, süzün ve JSON ya da CSV olarak dışa aktarın.",
+    "lc_desc": "Bitmiş bir canlı yayının sohbet tekrarını al, filtrele ve JSON ya da CSV olarak dışa aktar.",
     "lc_action": "Canlı sohbeti al",
-    "lc_none": "Bu video için canlı sohbet tekrarı yok.",
+    "lc_none": "Bu videoda canlı sohbet tekrarı yok.",
     "lc_exported": "{{name}} dışa aktarıldı",
     "hub": {
       "title": "Araçlar",
-      "subtitle": "LibreGet'in indirmenin ötesinde yaptığı her şey, tek yerde.",
-      "search_placeholder": "Araç, kategori veya platform ara…",
+      "subtitle": "LibreGet'in indirme dışında yaptığı her şey, tek bir yerde.",
+      "search_placeholder": "Araçları, kategorileri veya platformları ara…",
       "filter_label": "Platform",
       "categories": "Kategoriler",
       "ready_now": "Kullanıma hazır",
@@ -165,19 +165,19 @@
       "tool_count": "{{count}} araç",
       "tool_count_one": "1 araç",
       "empty_title": "Hiçbir şey bulunamadı",
-      "empty_desc": "Başka bir kelime deneyin veya platform süzgecini değiştirin.",
-      "not_on_this_os": "Bu araç sisteminizde ({{os}}) çalışmaz.",
+      "empty_desc": "Başka bir kelime deneyin veya platform filtresini değiştirin.",
+      "not_on_this_os": "Bu araç ({{os}}) platformunda çalışmaz.",
       "soon_title": "Geliştirme aşamasında",
-      "soon_desc": "Bu araç LibreGet'in yol haritasında ve henüz çalışmıyor. Nelerin geleceğini bilmeniz için listeleniyor."
+      "soon_desc": "Bu araç LibreGet'in gelecekteki planları arasında ama henüz icraat yok. Nelerin geleceğini çıtırdatmak  için listeliyoz."
     },
     "categories": {
       "youtube": {
         "name": "YouTube",
-        "desc": "İndirme, altyazılar, küçük resimler, yorumlar ve üst veriler."
+        "desc": "İndirme, altyazılar, küçük resimler, yorumlar ve üstveriler (metadata)."
       },
       "video": {
         "name": "Video düzenleme",
-        "desc": "LibreGet'ten çıkmadan videoları kesin, dönüştürün, kaydedin ve birleştirin."
+        "desc": "LibreGet'den çıkmadan videoları kes, dönüştür, kaydet ve birleştir."
       },
       "instagram": {
         "name": "Instagram",
@@ -185,7 +185,7 @@
       },
       "x": {
         "name": "X / Twitter",
-        "desc": "Başlıklar, gönderi görselleri, profil analizleri, medya, yer imleri, takipçiler, arşiviniz ve Grok."
+        "desc": "Flood, twit görselleri, profil istatikleri, medya, yer imleri, takipçiler, arşiviniz ve Grok."
       },
       "spotify": {
         "name": "Spotify",
@@ -193,7 +193,7 @@
       },
       "pdf": {
         "name": "PDF",
-        "desc": "Birleştirme, bölme, sıkıştırma, dönüştürme ve OCR."
+        "desc": "Birleştirme, bölme, sıkıştırma, dönüştürme ve OCR (Karakterleri Tanıma)."
       },
       "system": {
         "name": "Sistem",
@@ -213,7 +213,7 @@
       },
       "documents": {
         "name": "Belgeler",
-        "desc": "Slaytlar, dergiler, Google dosyaları ve görsel galerileri dosya olarak kaydedilir."
+        "desc": "Slaytlar, dergiler, Google dosyaları ve görsel galerilerini dosya olarak kaydeder."
       },
       "images": {
         "name": "Görseller",
@@ -221,7 +221,7 @@
       },
       "files": {
         "name": "Dosyalar",
-        "desc": "Kopyalar, toplu yeniden adlandırma, anlık arama ve uyanık tutma."
+        "desc": "Kopyalar, toplu yeniden adlandırma, anlık arama ve uyku moduna geçmeyi engelleme."
       },
       "downloads": {
         "name": "İndirmeler",
@@ -233,11 +233,11 @@
       },
       "pinterest": {
         "name": "Pinterest",
-        "desc": "Orijinal kalitede indirme, pano yedekleri, yapay zekâsız arama, kopyalar, kaynaklar ve renk paletleri."
+        "desc": "Orijinal kalitede indirme, pano yedekleri, yapay zeka olmadan arama yapma, kopyalar, kaynaklar ve renk paletleri."
       },
       "audio": {
         "name": "Ses",
-        "desc": "Sesi düzeltin: eşit ses seviyesi, arka plan gürültüsü yok, yayına hazır."
+        "desc": "Sesi düzeltin: ses seviyesi eşitleyici, arka plan gürültüsü engelleyici, yayına hazır."
       },
       "ctf": {
         "name": "CTF ve analiz",
@@ -245,7 +245,7 @@
       },
       "twitch": {
         "name": "Twitch",
-        "desc": "İfadeler, rozetler ve VOD sohbeti, doğrudan herkese açık uç noktalardan"
+        "desc": "İfadeler, rozetler ve VOD sohbeti, doğrudan herkese açık veri erişim noktaları"
       },
       "music": {
         "name": "Müzik",
