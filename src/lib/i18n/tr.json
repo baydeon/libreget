@@ -487,131 +487,131 @@
       },
       "files-rename": {
         "name": "Toplu yeniden adlandır",
-        "desc": "Uygulamadan önce önizlemeyle düzenli ifade, sayaç ve büyük/küçük harf değişiklikleri."
+        "desc": "(Regex) Uygulamadan önce önizlemeyle düzenli ifade, sayaç ve büyük/küçük harf değişiklikleri."
       },
       "files-search": {
         "name": "Dosya bul",
-        "desc": "Everything, Spotlight veya fd ile anlık arama."
+        "desc": "Spotlight veya fd ile anlık olarak istediğiniz herşeyi arayın."
       },
       "files-awake": {
         "name": "Uyanık tut",
-        "desc": "Uzun işler sırasında bilgisayarın uykuya geçmesini engelleyin."
+        "desc": "Uzun işlemler sırasında bilgisayarın uykuya geçmesini engelleyin."
       },
       "dl-aria2": {
         "name": "Hızlandırılmış indirme",
-        "desc": "aria2 ile 16 bağlantılı büyük dosyalar, devam ettirme ve sağlama toplamı."
+        "desc": "16 bağlantıya kadar aria2 ile indirmeleri duraklatabilir, devam ettirebilir veya eksik dosya kontrolü yapabilirsiniz."
       },
       "dl-manifest": {
         "name": "HLS / DASH bildirimi",
-        "desc": "Referer ve çerezle bir .m3u8 veya .mpd yapıştırın; FFmpeg bir MP4 kaydeder."
+        "desc": "Referer ve çerezle bi .m3u8 yada .mpd bağlantısı yapıştırın ve FFmpeg ile akışı bi MP4 dosyasına kaydedin."
       },
       "phone-send": {
         "name": "Telefona gönder",
-        "desc": "Eşleştirilmiş bir KDE Connect cihazına dosya, bağlantı ve metin."
+        "desc": "KDE Connect ile bağlı cihazınıza dosya, bağlantı yada metin gönderin."
       },
       "sys-harden": {
-        "name": "Windows'u sertleştir",
-        "desc": "hardentools'tan Makro, AutoRun, betik ana bilgisayarı, UAC ve Defender ayarları; geri alınabilir."
+        "name": "Windows'u Kırbaçla",
+        "desc": "Hardentools ile Windows'ta beyaz yakalıların kullandığı ofis uygualamarının sıradan kullanıcılar için yararsız ve açıklar barındıan özelliklerini kaldırın."
       },
       "speech-clone": {
-        "name": "Sesi klonla",
-        "desc": "3 ila 15 saniyelik bir örneği, her şeyi söyleyebilen bir sese dönüştürün; tamamen çevrimdışı."
+        "name": "Bi sesi klonla",
+        "desc": "3 ila 15 saniyelik bi ses örneğiniz ile tamamen çevrimdışı olarak her şeyi söyletebileceğiniz bir seslendirmen edinin."
       },
       "speech-design": {
         "name": "Ses tasarla",
-        "desc": "Yaşı, aksanı, tonu ve anlatımı tarif edin, yeni bir ses elde edin."
+        "desc": "Yaş, aksan, ses tonu ve konuşma tarzını belirleyerek yeni bir ses elde edin."
       },
       "speech-isolate": {
         "name": "Vokalleri ayır",
         "desc": "Sesi müzikten ve arka plan gürültüsünden ayırın."
       },
       "speech-dictation": {
-        "name": "Dikte",
-        "desc": "Genel kısayolla konuşun, metin imlecin olduğu yere yazılsın."
+        "name": "Sesle yazma",
+        "desc": "“Kısayol tuşuna basıp konuşun ve imlecin bulunduğu yere metin yazdırın."
       },
       "ai-humanize": {
         "name": "Metni insanlaştır",
-        "desc": "Yapay zekâ gibi görünen metni, ne dediğini değiştirmeden bir insan yazmış gibi yeniden yazın. Yapılandırılmış yapay zekâ üzerinde çalışır."
+        "desc": "Yapay zekâ tarafından oluşturulmuş gibi görünen bi metni değiştirmeden insan eliyle yazılmış gibi yapılandırılmış yapay zeka üzerinden düzenleyin."
       },
       "pin-download": {
         "name": "Pin indir",
-        "desc": "Orijinal kalitede görsel, MP4 olarak video, GIF, albüm veya hikâye sayfaları."
+        "desc": "Orijinal kalitede görsel, video, GIF, albüm veya hikâyeleri kaydedin."
       },
       "pin-board": {
         "name": "Pano yedeği",
-        "desc": "Bir panonun veya bölümün tüm pinleri; orijinaller, videolar, CSV/JSON ve artımlı eşitleme ile."
+        "desc": "Panonuza sabitlediğiniz herşeyi yada aslını ve videoları CSV/JSON olarak kademeli yedekleyin."
       },
       "pin-profile": {
         "name": "Profil yedeği",
-        "desc": "Bir profilin tüm herkese açık panoları, pano başına bir klasör ve oluşturulan pinler."
+        "desc": "Bir profilin herkese açık tüm panolarını ve sabitlemeleri (pin) pano başına bir klasör olacak şekilde yedekleyin."
       },
       "pin-search": {
         "name": "Yapay zekâsız ve reklamsız arama",
-        "desc": "Pinterest'te yapay zekâ görsellerini, tanıtılan pinleri ve videoları gizleyen süzgeçlerle arayın, sonra indirin."
+        "desc": "Pinterest'te yapay zekâ görsellerini, tanıtım pinlerini ve videoları filtreleyerek arayın, sonrasında indirebilirsiniz."
       },
       "pin-related": {
         "name": "Benzer pinler",
-        "desc": "Herhangi bir pinin \"Buna benzer olanlar\" bölümü; süzülebilir ve indirilebilir."
+        "desc": "Herhangi bi pinde \"Keşfedilecek daha fazla fikir\" bölümünü filtreleyebilir yada indirilebilirsiniz."
       },
       "pin-source": {
         "name": "Kaynağı bul",
-        "desc": "Hedef bağlantı, oluşturan, ölü bağlantı denetimi, Wayback Machine ve ters görsel arama."
+        "desc": "Pindeki bağlantıyı, oluşturan kişiyi bulabilir, Wayback Machine (Arşiv)'e bakabilir, ölü bağlantı denetimi ve tersine görsel aramaları yapabilirsiniz."
       },
       "pin-dupes": {
         "name": "Panodaki kopyalar",
-        "desc": "Bir panodaki aynı ve neredeyse aynı pinler; isteğe bağlı kaydı kaldırma ile."
+        "desc": "Panonuzdaki aynı yada benzer pinlerin kaydedilmemesini sağlayabilirsiniz."
       },
       "pin-palette": {
         "name": "Renk paleti",
-        "desc": "Bir panonun veya pinin paleti; hex, CSS veya JSON olarak."
+        "desc": "Bir panonun veya sabitin (pin) renk paletini hex, CSS veya JSON olarak ayarlayın."
       },
       "pin-export": {
         "name": "Çevrimdışı galeri, PDF, CSV",
-        "desc": "Bir pano; aranabilir HTML galeri, PDF moodboard veya elektronik tablo olarak."
+        "desc": "PDF moodboard veya e-tablolarda arama yapabileceğiniz bir HTML galerisi panosu oluşturur."
       },
       "pin-keywords": {
-        "name": "Anahtar kelime fikirleri",
-        "desc": "Arama önerileri, daraltmalar ve en iyi pinlerin kullandığı kelimeler."
+        "name": "Kelime fikirleri",
+        "desc": "Arama önerileri, arama daraltma seçenekleri ve en popüler pinlerde kullanılan kelimeler"
       },
       "x-download": {
-        "name": "Gönderi indir",
-        "desc": "Herhangi bir gönderideki video, görsel ve GIF'ler; en iyi kalitede."
+        "name": "Twitleri indirin",
+        "desc": "Herhangi bir gönderideki video, görsel ve GIF'leri en iyi kalitede indirin."
       },
       "x-thread": {
-        "name": "Başlığı aç",
-        "desc": "Tüm başlık tek sayfada; Markdown, HTML veya metin olarak dışa aktarılır."
+        "name": "Floodu aç",
+        "desc": "Tüm floodu tek bir sayfada Markdown, HTML veya metin olarak dışa aktarılır."
       },
       "x-card": {
-        "name": "Gönderiden görsele",
-        "desc": "Bir gönderiyi her yerde paylaşmak için temiz bir PNG karta dönüştürün."
+        "name": "Twitden görsele",
+        "desc": "Bir twiti ss almış ve düzenlemiş gibi paylaşmak için temiz bir PNG'ye dönüştürün."
       },
       "x-profile": {
         "name": "Profil röntgeni",
-        "desc": "Herhangi bir hesabın etkileşimi, en iyi paylaşım zamanı, en iyi gönderileri ve etiketleri."
+        "desc": "Herhangi bir hesabın etkileşimleri, zamanının en iyisileri, en iyi twit ve etiketleri stalklayın."
       },
       "x-media": {
-        "name": "Profil medyası",
-        "desc": "Bir profildeki tüm fotoğraf ve videolar, orijinal kalitede, tek seferde."
+        "name": "Profildeki medyalar",
+        "desc": "Bi profildeki tüm fotoğraf ve videoları orijinal kalitede, tek seferde indirin."
       },
       "x-search": {
         "name": "Gelişmiş arama",
-        "desc": "X operatörleriyle sorgu oluşturun, trendleri görün, sonuçları dışa aktarın."
+        "desc": "Twitter operatörleriyle sorgu oluşturun, trendleri görün, sonuçları dışarı aktarın."
       },
       "x-bookmarks": {
         "name": "Yer imlerini dışa aktar",
-        "desc": "Tüm yer imleriniz klasörleriyle; JSON, CSV, Markdown veya HTML olarak."
+        "desc": "Tüm yer imleriniz klasör oluşturarak; JSON, CSV, Markdown veya HTML olarak dışarı aktarın."
       },
       "x-unfollow": {
         "name": "Seni takip etmeyenler",
-        "desc": "Takip edilenleri takipçilerle karşılaştırın ve beyaz listeyle güvenle takibi bırakın."
+        "desc": "Takip ve takipçileri karşılaştırarak oluşturulan listeden takibi bırakabilirsiniz."
       },
       "x-archive": {
-        "name": "X arşiviniz",
-        "desc": "Veri zip dosyasını çevrimdışı açın: istatistikler, en iyi gönderiler, beğeniler ve takip listeleri."
+        "name": "Twitter/X arşiviniz",
+        "desc": "Twitter'dan talep ettiğiniz arşiv zip dosyasını çevrimdışı açın ve istatistikler, en iyi twitler, favlar ve takip listeleri analizi yapın."
       },
       "x-grok": {
         "name": "Grok",
-        "desc": "Canlı X aramasıyla Grok'a sorun veya bir başlığı xAI API'si ya da X oturumunuzla özetletin."
+        "desc": "Canlı Twitter/X aramasıyla Grok'a sorun veya bir başlığı xAI API'si ya da Twitter/X oturumunuzla özetletin."
       },
       "ig-bulk": {
         "name": "Çok sayıda bağlantı indir",
